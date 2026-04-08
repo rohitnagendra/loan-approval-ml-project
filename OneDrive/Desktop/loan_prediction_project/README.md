@@ -25,6 +25,13 @@ An end to end machine learning project that predicts loan approval using applica
 pip install -r requirements.txt
 python train.py
 streamlit run app.py
+
+##  Limitations
+
+- The dataset used is small, which may affect the accuracy and generalization of the model  
+- Only a few features (income, loan amount, credit history) are considered, while real-world decisions involve more factors  
+- The system does not provide detailed explanations for predictions  
+- The project is built for learning purposes and is not suitable for real financial decision-making  
  
  ## Future work
 
